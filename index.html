@@ -1,253 +1,235 @@
 <!DOCTYPE html>
-<html lang="en" >
+<html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Zoe De Simone</title>
-  <link rel="stylesheet" href="./style.css">
-  <meta http-equiv="imagetoolbar" content="no" />
-
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 </head>
-
 <body>
-  <div id="grad2">   
-<!-- partial:index.partial.html -->
-  <html>
-  <head>
-	<link rel="stylesheet" href="style.css" />
-  <script type="text/javascript" src="actions.js"></script>
-  <meta http-equiv="imagetoolbar" content="no" />
-  </head>
-	<title>Zoe De Simone</title>
-</style>
-  
-  <div class="header">
-  <a href="#default" class="logo"class="active" >@2023, Zoe De Simone</a>
-  <div class="header-right">
-    <a href="#projects">Projects</a>
-    <a href="#publications">Publications</a>
-    <a href="#opensource">Open Source</a>
-  </div>
-</div>
-  <div class="circle1"></div>
-  <div class="circle2"></div>
-  <div class="circle4"></div>
-  <i></i>
-  <i></i>
-  <div class="title"></div>
-  
-   <a id="home" style="visibility: hidden">Home Anchor</a> 
-<div class="intro-container" >
-  <div class="image-container">
-    <img src="../img/headshot/Zoe.jpg" alt="headshot" class="img" />
-  </div>
-  <h1b>Hello, I'm <b>Zoe De Simone</b>, a PhD student in Computer Science at MIT, and a NSF Graduate Research Fellow.</h1b></div>
-    
-  <div class="intro-container">
-    <h1c>I work with <a href="https://www.ashiawilson.com/">Ashia Wilson</a> and <a href="https://vis.csail.mit.edu/">Arvind Satyanarayan</a> in MIT's <a href="https://www.csail.mit.edu/">CSAIL</a>, focusing on Human AI-alignment in Generative AI models. Previously, I completed my Master's in Building Technology and EECS at MIT, advised by Christoph Reinhart in the <a href="https://web.mit.edu/sustainabledesignlab/">Sustainable Design Lab</a>, where I developed decision-making tools for building decarbonization to help cities meet emission reduction targets with equity considerations.  
-  
-I earned my B.Arch from Cornell University, where I co-developed <a href="https://www.eddy3d.com/">Eddy3D</a>, and focused on surrogate machine learning models for airflow simulations in buildings. I've also worked as a quant at <a href="https://point72.com/">Point72</a>, focusing on futures and derivatives, and interned at <a href="https://www.smartfab.ai/">SmartFab</a> on AI & analytics for industrial manufacturing.</h1c>
-  </div>
-<div class="intro-container">
-  <a class= "four" href="https://www.linkedin.com/in/zoedesimone">Linkedin ↗</a>
-  <a class= "four" href="https://github.com/zoedesimone">Github ↗</a>
-  </div>
-</div> 
+  <nav class="nav" aria-label="Main">
+    <a href="#hero" class="nav-logo">Zoe De Simone</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#news">News</a>
+      <a href="#work">Work</a>
+      <a href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
   <main>
-  
-   <!--.  PROJECTS -->
-<div class = "container-pro"> 
- <div class = "title"><h3-caps>Projects</h3-caps><a id="projects" style="visibility: hidden">Projects Anchor</a>
- </div>
- <!--.  ACCORDION -->
-
-<button class="accordion">
-  <div class ="acc-title">Generative AI Toolkit and WebApp to analyze and improve the fairness of Image Models.</div>
-  <div class ="acc-year">2023 - Ongoing</div>
-  <div class ="acc-desc"><a class="three" href="https://arxiv.org/abs/2309.09944">Paper: <b>De Simone, Z.</b>, Boggust, A., Satyanarayan, A, Wilson, A.↗ </a></div>
-  <div class ="acc-desc"><a class= "three" href= "https://www.csail.mit.edu/">MIT Computer Science and Artificial Intelligence Lab (CSAIL) ↗</a></div>
-  <div class ="acc-desc"><a class= "three" href= "https://github.com/zoedesimone/diffusionworldviewer">Code + Notebook  ↗</a></div>
-  <div class ="acc-desc"><a class= "three" href= "https://arxiv.org/abs/2309.09944">Paper ↗</a></div>
-</button>
-<div class="panel">
-  <p><b>Abstract:</b>Generative text-to-image (GTI) models produce high-quality images from short textual descriptions and are widely used in academic and creative domains. However, GTI models frequently amplify biases from their training data, often producing prejudiced or stereotypical images. Yet, current bias mitigation strategies are limited and primarily focus on enforcing gender parity across occupations. To enhance GTI bias mitigation, we introduce DiffusionWorldViewer, a tool to analyze and manipulate GTI models' attitudes, values, stories, and expectations of the world that impact its generated images. Through an interactive interface deployed as a web-based GUI and Jupyter Notebook plugin, DiffusionWorldViewer categorizes existing demographics of GTI-generated images and provides interactive methods to align image demographics with user worldviews. In a study with 13 GTI users, we find that DiffusionWorldViewer allows users to represent their varied viewpoints about what GTI outputs are fair and, in doing so, challenges current notions of fairness that assume a universal worldview. </p>
-  <div class="video-container">
-    <image id="my-image">
-    <img src="../img/Worldviewer/Dashboard_UI.jpg"/>
-  </image>
-  </div>  
-</div>
-	
-<button class="accordion">
-  <div class ="acc-title">MIT - Decision Making Software for 2050 Carbon Neutrality Goals</div>
-  <div class ="acc-year">2022 - Ongoing</div>
-  <div class ="acc-desc"><a class= "three" href= "https://web.mit.edu/sustainabledesignlab/">MIT Sustainable Design Lab ↗</a></div>
-  <div class ="acc-desc"><a class= "three" href= "https://www.sciencedirect.com/science/article/pii/S0301421525003052"><b>De Simone, Z.</b>, Reinhart, C., Arcaya, M. (2025). Energy transition and equity: Quantifying pathways to building decarbonization based on notions of fairness. Energy Policy ↗ </a></div>
-  <div class ="acc-desc"><a class= "three" href= "https://dspace.mit.edu/handle/1721.1/157353"><b>De Simone, Z.</b>(2024). Developing frameworks for an equitable future: from building decarbonization to generative modeling (Masters dissertation). Massachusetts Institute of Technology ↗ </a></div>
-  <div class ="acc-desc"><a class= "three" href= "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4810876">Berzolla, Z., <b>De Simone, Z.</b>, & Reinhart, C. (2025). Modeling techno-economic adoption of building energy retrofits at the city-scale. SSRN ↗ </a></div>
-  <div class ="acc-desc"><a class= "three" href= "https://medium.com/@zoed_46843/decarbonizing-homes-without-leaving-people-behind-5f8a2471900d"><b>De Simone, Z.</b>(2025). Decarbonizing Homes Without Leaving People Behind: What a small Midwestern city taught us about balancing climate goals, equity, and budgets — and why timing is everything. (Blog Post) ↗ </a></div>
-</button>
-<div class="panel">
-  <p>Developing an environmental, financial modeling and decision-making tool and workflow in Python to assist cities in achieving their 2050 carbon neutrality goals, by reducing carbon emissions of the building stock through energy efficiency improvements. Analyzing the equity of decarbonization policy implications on future city scenarios. In collaboration with Prof.Christoph Reinhart and Zach Berzolla in the MIT Sustainable Design Lab. </p>
-</div>
-
-
-<button class="accordion"><div class ="acc-title">Eddy3D - Airflow Analysis Software</div>
-  <div class ="acc-year">2020 - 2022</div>
-  <div class ="acc-year"><a class="three" href="https://publications.ibpsa.org/conference/paper/?id=bs2021_30632">Paper: <b>De Simone Z.</b>, Kastner P. ,Dogan T. ↗</a></div>
-  <div class ="acc-desc"><a class= "three" href= "https://es.aap.cornell.edu/">Cornell Environmental Systems Lab  ↗</a></div>
-  <div class ="acc-desc"><a class= "three" href= "https://www.eddy3d.com/">Free software with more than 10k downloads  ↗</a></div>
-  <div class ="acc-desc"><a class= "three" href= "https://casc.org/researchpub/brochures/">Featured in Coalition for Academic Scientific Computation (CASC) Brochure to promote computation to US Congress ↗</a></div>
-  <div class ="acc-desc"><a class= "three" href= "https://news.cornell.edu/stories/2021/07/software-tool-breathes-life-post-covid-office-airflow">Featured in Cornell Chronicle↗</a></div>
-</button>
-<div class="panel">
-  <p>As offices and buildings reopen during the covid pandemic, it is more important than ever that designers and policy makers have the right methods to analyze the safety of indoor spaces. In light of the problem, I developed a software tool, Indoor Eddy3D, to simulate the impact of architectural floor plan layouts and ventilation on indoor air quality and Sars-CoV-2 spread.
-The tool allows for better decision making, informed by particle data, air movement and 3 dimensional space organization. The tool and workflow was developed with Patrick Kastner and Timur Dogan, and presented at the 2021 Building Simulation Conference.</p>
-<!--.  ACCORDION -->
-<div class="arrow-container">
-  <div class="long-arrow-right"></div>
-</div>
-<ul class="images">
-  <li><img src="../img/Eddy/flow_square-01.jpg"/></li>
-  <li><img src="../img/Eddy/CaseStudy.gif"/></li> 
-  <li><img src="../img/Eddy/Validation.jpg"/></li> 
-  <li><img src="../img/Eddy/RestaurantTables.jpg"/></li> 
-  <li><img src="../img/Eddy/Setup.jpg"/></li> 
-</ul>
-  </div>
-
-  <button class="accordion"><div class ="acc-title">FlexiArch - Flexibility Analysis and Design Decision-Making Tool</div>
-    <div class ="acc-year">2021 - 2022</div>
-    <div class ="acc-desc"><a class= "three" href= "https://www.sciencedirect.com/science/article/abs/pii/S235271022301358X">Paper: <b>De Simone Z.</b>, Zheng T., Xu B., Kalantari S. ↗</a></div>
-    <div class ="acc-desc"><a class= "three" href= "https://www.dail.human.cornell.edu/">Cornell Design and Augmented Intelligence Lab  ↗</a></div>
-    
-  </button>
-  <div class="panel">
-    <p>Decision making and analysis tool to evaluate the flexibility of architecture floor plans. Developed in collaboration with Tx Zheng, Bill Xu and Dr. Saleh Kalantari.</p>
-    <p><b>Abstract:</b>The term “Flexibility” in architecture refers to the capability of a building to continuously alter its spatial arrangement to accommodate evolving demands. Flexibility is a crucial aspect of sustainability as it reduces the need for costly structural renovations, relocations, and demolitions. Currently there are limited tools available to evaluate architectural Flexibility during the design process, and the available tools are unwieldy and/or limited in the range of parameters that they consider. The current project was conducted to help fill this gap, by (1) developing a new computational tool, “FlexiArch,” to consolidate and implement Flexibility factors from the prior research literature; and (2) conducting a practitioner survey (n = 237) to assess similarities or differences between working architects’ perceptions of floorplan Flexibility vs. the literature-based computational scoring. We found that the aggregated architects were unable to differentiate literature-based Flexibility features in the floorplans, rating all designs essentially the same. The computational approach, in contrast, demonstrated a much higher level of discrimination. We interpret this result to mean that there is not a strong agreement between current working architects and the academic literature on the topic of floorplan Flexibility. While additional research is needed to fully ascertain the reasons for this discrepancy, we feel it is likely that architectural designers may be, on average, insufficiently trained in understanding the importance of Flexibility and how to achieve it. Tools such as FlexiArch can potentially assist in filling this training/knowledge gap by providing robust quantitative feedback and encouraging designers to consider Flexibility issues in their work.</p>
-    <div class="arrow-container">
-      <div class="long-arrow-right"></div>
-    </div>
-    <ul class="images">
-      <li><img src="../img/Flexiarch/tool.jpg"/></li>
-      <li><img src="../img/Flexiarch/FloorPlan1.jpg"/></li>
-      <li><img src="../img/Flexiarch/FloorPlan2.jpg"/></li>
-      <li><img src="../img/Flexiarch/FloorPlan3.jpg"/></li>
-      <li><img src="../img/Flexiarch/FloorPlan4.jpg"/></li>
-      <li><img src="../img/Flexiarch/FloorPlan5.jpg"/></li>
-    </ul>  
-  </div>
-
-  <button class="accordion"><div class ="acc-title">Interactive Storytelling WebApp on Migration</div>
-    <div class ="acc-year">2023</div>
-    <div class ="acc-desc"><a class= "three" href= "https://nickmannhardt.github.io/data-viz-migration/">Live Demo ↗</a></div>
-    <div class ="acc-desc"><a class= "three" href= "https://github.com/NickMannhardt/data-viz-migration">GitHub Repo ↗</a></div>
-    <div class ="acc-desc"><a class= "three" href= "https://vis-society.github.io/">Class project for Interactive Data Visualization @ MIT CSAIL ↗</a></div>
-    <div class ="acc-desc"><a class= "three" href= "">Collaborators: Nick Manhardt; Natasha Hirt</a></div>
-  </button>
-  <div class="panel">
-    <p>Developed an interactive web application elucidating the intricate choices South American migrants encounter en route to the US via storytelling. The user interface leverages Svelte and D3.js. To ensure optimal performance with our extensive migration datasets, we established an API using Python Flask, hosted on Google Cloud. This architecture facilitates data manipulation in Python, retrieving only the refined (filtered and aggregated) data essential for our visual displays.</p>
-    <div class="video-container">
-      <video id="myVideo" width="1280" height="720" autoplay muted loop>
-        <source src="..\img\DataStorytelling\speedup_walkthrough.mp4" type="video/mp4">
-        Your browser does not support videos.
-    </video>
-  </div>
-  <p></p>
-</div>
-
-    <button class="accordion"><div class ="acc-title">woodfit - Software & Hardware Robotic Manufacturing Process</div>
-      <div class ="acc-year">2020 - 2022</div>
-      <div class ="acc-desc"><a class= "three" href= "https://labs.aap.cornell.edu/robotic-construction-lab">Cornell Robotic Construction Lab  ↗</a></div>
-    </button>
-    <div class="panel">
-      <p>Designed implemented, and tested a novel manufacturing process using six-axis robotic arms which reduces material waste up to 100%. Built a software tool that converts complex computational 3D NURBS surfaces into robotically-manufactured timber shells using C#. Lead the hardware design, construction, and testing of a custom end effector for ABB six-axis robotic arms. Project in collaboration with Sasa Zivkovic.</p>
-      <div class="arrow-container">
-        <div class="long-arrow-right"></div>
+    <!-- 1. Hero -->
+    <section id="hero" class="section hero">
+      <div class="hero-photo">
+        <img src="img/headshot/Zoe.jpg" alt="Zoe De Simone" />
       </div>
-      <ul class="images">
-      <li><img src="../img/woodfit/diagram2.png"/></li>
-      <li><img src="../img/woodfit/endeffector.png"/></li>
-      <li><img src="../img/woodfit/prototype.png"/></li>
-      <li><img src="../img/woodfit/computational.png"/></li>
-      <li><img src="../img/woodfit/simulate.png"/></li>
-    </ul>
-  </div>
-
-    <button class="accordion"><div class ="acc-title">Personal website</div>
-      <div class ="acc-year">2022 - ongoing</div>
-      <div class ="acc-desc"><a class= "three" href= "https://github.com/zoedesimone/zoedesimone.github.io">GitHub Repo ↗</a></div>
-    </button>
-    <div class="panel">
-      <p>Made this website in CSS, HTML and JavaScript from scratch to gain familiarity with the basics.</p>
+      <div class="hero-content">
+        <h1 class="hero-name">Zoe De Simone</h1>
+        <p class="hero-title">PhD Student, MIT CSAIL · NSF Graduate Fellow</p>
+        <p class="hero-tagline">I build applied machine learning systems that support human decision-making and creative collaboration.</p>
+        <p class="hero-links">
+          <a href="mailto:zoed@mit.edu">Email</a>
+          <span class="sep">·</span>
+          <a href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <span class="sep">·</span>
+          <a href="https://scholar.google.com/citations?user=YOUR_SCHOLAR_ID" target="_blank" rel="noopener">Google Scholar</a>
+          <span class="sep">·</span>
+          <a href="https://github.com/zoedesimone" target="_blank" rel="noopener">GitHub</a>
+          <span class="sep">·</span>
+          <a href="https://www.linkedin.com/in/zoedesimone" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+        <p class="hero-previously">Previously: Sustainable Design Lab (MIT), Cornell Environmental Systems Lab, SmartFAB, Point72.</p>
       </div>
-    </div>
-  </div>
-  
-<div id="grad1">   
-<!--.  PUBLICATIONS -->
-<div class = "container-pro"> 
- <div class = "title"><h3-caps>Featured Publications</h3-caps><a id="publications" style="visibility: hidden">Publications Anchor</a></div>
- <li> <a class= "three" href= "https://www.sciencedirect.com/science/article/pii/S0301421525003052"><b>De Simone, Z.</b>, Reinhart, C., Arcaya, M. (2025). Energy transition and equity: Quantifying pathways to building decarbonization based on notions of fairness. Energy Policy ↗ </a></li>
- <li> <a class="three" href="https://arxiv.org/abs/2406.02706"><b>De Simone, Z.</b>, Biswas, S., & Wu, O. (2024). Window to Wall Ratio Detection using SegFormer. CVPR Workshop ↗ </a></li>  
- <li> <a class="three" href="https://dspace.mit.edu/handle/1721.1/157353"><b>De Simone, Z.</b>(2024). Developing frameworks for an equitable future: from building decarbonization to generative modeling (Masters dissertation). Massachusetts Institute of Technology ↗ </a></li>  
- <li> <a class="three" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4810876">Berzolla, Z., <b>De Simone, Z.</b>, & Reinhart, C. (2025). Modeling techno-economic adoption of building energy retrofits at the city-scale. SSRN ↗ </a></li> 
- <li> <a class="three" href="https://arxiv.org/abs/2309.09944"><b>De Simone, Z.</b>, Boggust, A., Satyanarayan, A, Wilson, A. (2023). DiffusionWorldViewer: Exposing and Broadening the Worldview Reflected by Generative Text-to-Image Models. Arxiv (Pre-print) ↗ </a></li> 
-  <li> <a class="three" href="https://www.sciencedirect.com/science/article/abs/pii/S235271022301358X"><b>De Simone, Z.</b>, Zheng, T., Xu, B, Kalantari, S. (2023). FlexiArch: A computational tool to assess the longevity of buildings through flexibility. Journal of Building Engineering ↗ </a></li> 
-  <li> <a class="three" href="https://publications.ibpsa.org/conference/paper/?id=bs2021_30632"><b>De Simone, Z.</b>, Kastner, P., Dogan, T. (2021). Towards Safer Work Environments During the COVID-19 Crisis: A Study of Different Floor Plan Layouts and Ventilation Strategies Coupling Open FOAM and Airborne Pathogen Data for Actionable, Simulation-based Feedback in Design. Building Simulation 2021 Conference ↗ </a></li>
-  
-  </div>
-  
+    </section>
 
-<!--.  OPEN SOURCE -->
-<div class = "container-pro"> 
- <div class = "title"><h3-caps>Open Source</h3-caps><a id="opensource" style="visibility: hidden">OpenSource Anchor</a></div>
-<li> <a class="three" href="https://github.com/zoedesimone/DiffusionWorldViewer"><b>Diffusion Worldviewer</b> - WebApp to interactively analyze and edit the biases in Generative Image models.
-  Avaliable on GitHub ↗</a>
- </li>	
-  <li><a class="three" href="https://test.pypi.org/project/Census-API-GDF-zoed/0.0.1/"><b>In Progress: CensusAPI</b> - Implementation of US Census API calls in form of a python library.
-    Avaliable on TestPyPi ↗</a>
- </li>
-    </div>
-  
- 
-<!--.  LECTURE -->
-<div class = "container-pro"> 
- <div class = "title"><h3-caps>Lectures</h3-caps></div>
-  <li> <b>2024, CVPR Workshop on Computer Vision in the Built Environment</b>, Original Paper Presentation.</li>
-  <li> <b>2024, Northeast HCI Meeting</b>, Original Paper Presentation.</li>
-  <li> <b>2023, Cornell University</b>, Guest Lecture for Generative Design Course.</li>
-  <li> <b>2021, Building Simulation Conference</b>, Original Paper Presentation.</li>
-  <li> <b>2021, Cornell University</b>, Guest Lecture for Robotic Routines Course.</li>
-  <li> <b>2019, Cornell University</b>, Daylight Simulation Workshop.</li>
-    </div>
+    <!-- 2. About -->
+    <section id="about" class="section about">
+      <h2 class="section-head">About</h2>
+      <div class="about-text">
+        <p>I started in architecture, designing physical systems shaped by airflow, light, and constraint. That experience led me to machine learning — first through physics-informed simulation tools, and later through multimodal generative systems.</p>
+        <p>Today, I build applied ML systems that integrate into real decision workflows — from city-scale decarbonization planning to human–AI co-creation tools. I care about building intelligent systems that are not only powerful, but legible, steerable, and useful in practice.</p>
+      </div>
+    </section>
 
-<div class="circle1"></div>
-<div class="circle5"></div>
-<!--.  AWARDS -->
+    <!-- Recent News -->
+    <section id="news" class="section news">
+      <h2 class="section-head">Recent News</h2>
+      <ul class="news-list">
+        <li class="news-item">
+          <span class="news-date">2025</span>
+          <span class="news-text">Energy Policy paper on equity and building decarbonization published.</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">2024</span>
+          <span class="news-text">Presented Window-to-Wall Ratio Detection using SegFormer at CVPR Workshop on Computer Vision in the Built Environment.</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">2024</span>
+          <span class="news-text">Joined MIT CSAIL as a PhD student; NSF Graduate Research Fellow.</span>
+        </li>
+      </ul>
+    </section>
 
-<div class = "container-pro"> 
-  <div class = "title"><h3-caps>Fellowships & Awards</h3-caps></div>
-   <li><a class="three" href="https://www.research.gov/grfp/AwardeeList.do?method=loadAwardeeList"><b>National Science Foundation Graduate Research Fellow</b> (2022-2027) ↗</a></li>
-   <li><a class="three" href="https://aap.cornell.edu/news-events/announcements/aap-students-named-2020-rawlings-cornell-presidential-research-scholars"><b>Cornell Hunter Rawlings III Presidential Research Scholar</b> (2020-2022) ↗</a></li>
-   <li><a class="three" href="https://aap.cornell.edu/news-events/announcements/2021-22-student-academic-awards-and-prizes"><b>Cornell Charles Goodwin Sands Memorial Medal</b>, Highest GPA in B.Arch. program (2022) ↗</a></li>
-   <li><a class="three" href="https://aap.cornell.edu/news-events/announcements/2021-22-student-academic-awards-and-prizes"><b>Cornell Clifton Beckwith Brown Memorial Medal</b>, Best undergraduate thesis (2022) ↗</a></li>
-   <li><b>The Addison G. Crowley, B. L. Arch '38 Prize</b>, Highest GPA in B.Arch. program (2020)</li>
-   <li><b>The Seipp Prize</b>, Winner of design competition in B.Arch. class (2019)</li>
-   <li><b>The Baird Prize</b>, Winner of design competition in B.Arch. class (2019)</li>
-   <li><b>The York Prize</b>, Winner of design competition in B.Arch. class (2018)</li>
-   
-     </div>
-    
-<!--.  FOOTER -->    
-<div class="footer">
-  <a href="https://www.linkedin.com/in/zoedesimone">Linkedin</a>
-  <a href="#home">@2023, Zoe De Simone</a>
-  <a href="https://github.com/zoedesimone">Github</a>
-  
-    </div>   
-</html>
-<!-- partial -->
-  <script  src="./script.js"></script>
+    <!-- 3. Research & Systems Themes -->
+    <section id="themes" class="section themes">
+      <h2 class="section-head">Research & Systems Themes</h2>
+      <div class="theme-grid">
+        <article class="theme-card">
+          <h3>Multimodal & Generative AI Systems</h3>
+          <p>Designing and implementing interactive systems that operationalize generative models in real workflows.</p>
+          <ul class="theme-links">
+            <li><a href="https://arxiv.org/abs/2309.09944" target="_blank" rel="noopener">DiffusionWorldViewer</a></li>
+          </ul>
+        </article>
+        <article class="theme-card">
+          <h3>Simulation-Driven Decision Systems</h3>
+          <p>Building physics-informed and stochastic modeling frameworks for complex planning under uncertainty.</p>
+          <ul class="theme-links">
+            <li><a href="https://www.sciencedirect.com/science/article/pii/S0301421525003052" target="_blank" rel="noopener">City-Scale Decarbonization</a></li>
+            <li><a href="https://www.eddy3d.com/" target="_blank" rel="noopener">Eddy3D & CFD Surrogate</a></li>
+          </ul>
+        </article>
+        <article class="theme-card">
+          <h3>Human–AI Workflow Design</h3>
+          <p>Integrating ML systems into expert environments and decision processes.</p>
+          <ul class="theme-links">
+            <li><a href="https://arxiv.org/abs/2309.09944" target="_blank" rel="noopener">DiffusionWorldViewer</a></li>
+            <li><a href="https://www.sciencedirect.com/science/article/pii/S0301421525003052" target="_blank" rel="noopener">Decarbonization Toolkit</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
 
+    <!-- 4. Selected Work -->
+    <section id="work" class="section work">
+      <h2 class="section-head">Selected Work</h2>
+      <div class="work-grid">
+        <article class="work-card">
+          <div class="work-card-image">
+              <img src="img/Worldviewer/Dashboard_UI.jpg" alt="DiffusionWorldViewer" loading="lazy" />
+            </div>
+          <div class="work-card-body">
+            <h3 class="work-card-title">DiffusionWorldViewer</h3>
+            <p class="work-card-authors">Zoe De Simone, Angie Boggust, Arvind Satyanarayan, Ashia Wilson</p>
+            <p class="work-card-venue">arXiv (2023)</p>
+            <p class="work-card-desc">Interactive web system for analyzing and editing bias in text-to-image diffusion models.</p>
+            <div class="work-card-tags">
+              <a href="https://arxiv.org/abs/2309.09944" target="_blank" rel="noopener" class="work-tag">Paper</a>
+              <a href="https://github.com/zoedesimone/diffusionworldviewer" target="_blank" rel="noopener" class="work-tag">Code</a>
+              <a href="https://github.com/zoedesimone/diffusionworldviewer" target="_blank" rel="noopener" class="work-tag">Demo</a>
+            </div>
+          </div>
+        </article>
+        <article class="work-card">
+          <div class="work-card-image">
+            <img src="img/city-scale-decarbonazation/Picture3.jpg" alt="City-Scale Decarbonization Toolkit" loading="lazy" />
+          </div>
+          <div class="work-card-body">
+            <h3 class="work-card-title">City-Scale Decarbonization Toolkit</h3>
+            <p class="work-card-authors">Zoe De Simone, Christoph Reinhart, Mariana Arcaya</p>
+            <p class="work-card-venue">Energy Policy (2025) · MIT MS Thesis (2024)</p>
+            <p class="work-card-desc">Human-in-the-loop stochastic optimization framework for equitable retrofit planning.</p>
+            <div class="work-card-tags">
+              <a href="https://www.sciencedirect.com/science/article/pii/S0301421525003052" target="_blank" rel="noopener" class="work-tag">Paper</a>
+              <a href="https://dspace.mit.edu/handle/1721.1/157353" target="_blank" rel="noopener" class="work-tag">Paper</a>
+            </div>
+          </div>
+        </article>
+        <article class="work-card">
+          <div class="work-card-image">
+              <img src="img/Eddy/flow_square-01.jpg" alt="Eddy3D" loading="lazy" />
+            </div>
+          <div class="work-card-body">
+            <h3 class="work-card-title">Eddy3D & CFD Surrogate Model</h3>
+            <p class="work-card-authors">Zoe De Simone, Patrick Kastner, Timur Dogan</p>
+            <p class="work-card-venue">Building Simulation Conference (2021)</p>
+            <p class="work-card-desc">Physics-informed ML system reducing simulation time from 3+ hours to ~1 second. 20k+ downloads.</p>
+            <div class="work-card-tags">
+              <a href="https://publications.ibpsa.org/conference/paper/?id=bs2021_30632" target="_blank" rel="noopener" class="work-tag">Paper</a>
+              <a href="https://www.eddy3d.com/" target="_blank" rel="noopener" class="work-tag">Software</a>
+            </div>
+          </div>
+        </article>
+        <article class="work-card work-card-hidden">
+          <div class="work-card-image work-card-image-placeholder">
+            <span>In progress</span>
+          </div>
+          <div class="work-card-body">
+            <h3 class="work-card-title">From One-Shot Generation to Co-Creation Partners</h3>
+            <p class="work-card-authors">Zoe De Simone (with Arvind Satyanarayan, Fredo Durand)</p>
+            <p class="work-card-venue">In progress</p>
+            <p class="work-card-desc">Designing a multimodal AI system for iterative, user-steered image generation.</p>
+            <div class="work-card-tags"></div>
+          </div>
+        </article>
+        <article class="work-card">
+          <div class="work-card-image">
+            <img src="img/window-to-wall-ratios/WWR.png" alt="Window-to-Wall Ratio Detection using SegFormer" loading="lazy" />
+          </div>
+          <div class="work-card-body">
+            <h3 class="work-card-title">Window-to-Wall Ratio Detection using SegFormer</h3>
+            <p class="work-card-authors">Zoe De Simone, Sumit Biswas, Oliver Wu</p>
+            <p class="work-card-venue">CVPR Workshop on Computer Vision in the Built Environment (2024)</p>
+            <p class="work-card-desc">Semantic segmentation pipeline for façade glazing ratio prediction from street-view imagery.</p>
+            <div class="work-card-tags">
+              <a href="https://arxiv.org/abs/2406.02706" target="_blank" rel="noopener" class="work-tag">Paper</a>
+              <a href="https://github.com/zoedesimone/wwr-semantic-segmentation" target="_blank" rel="noopener" class="work-tag">Code</a>
+            </div>
+          </div>
+        </article>
+        <article class="work-card">
+          <div class="work-card-image">
+            <img src="img/Flexiarch/tool.jpg" alt="FlexiArch" loading="lazy" />
+          </div>
+          <div class="work-card-body">
+            <h3 class="work-card-title">FlexiArch</h3>
+            <p class="work-card-authors">Zoe De Simone, Tx Zheng, Bill Xu, Saleh Kalantari</p>
+            <p class="work-card-venue">Journal of Building Engineering (2023)</p>
+            <p class="work-card-desc">Computational tool to assess building longevity through flexibility; practitioner survey (n=237).</p>
+            <div class="work-card-tags">
+              <a href="https://www.sciencedirect.com/science/article/abs/pii/S235271022301358X" target="_blank" rel="noopener" class="work-tag">Paper</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="work-scholar"><a href="https://scholar.google.com/citations?user=YOUR_SCHOLAR_ID" target="_blank" rel="noopener">Full publication list on Google Scholar →</a></p>
+    </section>
+
+    <!-- 6. Industry & Experience -->
+    <section id="industry" class="section industry">
+      <h2 class="section-head">Industry & Experience</h2>
+      <p class="industry-text">I have worked in AI-driven manufacturing and systematic macro investing, where I built and integrated ML systems into production workflows. My work focused on multimodal pipelines, dashboard redesign, model integration, and human–AI decision support. Selected details available upon request.</p>
+    </section>
+
+    <!-- 7. Honors & Talks -->
+    <section id="honors" class="section honors">
+      <h2 class="section-head">Honors & Talks</h2>
+      <p class="honors-block">
+        <span class="honors-label">Honors:</span> NSF Graduate Research Fellow (2022–2027) · Cornell Best Thesis Award (2022) · Hunter Rawlings Presidential Scholar (2020–2022) · 3× Design Awards (Cornell Studio)
+      </p>
+      <p class="honors-block">
+        <span class="honors-label">Talks:</span> MIT Graphics Lab 2025 · Apple 2025 · <a href="https://cvpr.thecvf.com/" target="_blank" rel="noopener">CVPR Workshop 2024</a> · Northeast HCI 2024 · Cornell Generative Design 2023 · Building Simulation 2021 · Cornell Robotics 2021
+      </p>
+    </section>
+
+    <!-- 8. Contact -->
+    <section id="contact" class="section contact">
+      <h2 class="section-head">Contact</h2>
+      <p class="contact-intro">I'm open to collaborations and conversations about applied ML systems, human–AI interaction, and decision-support tools.</p>
+      <p class="contact-email"><a href="mailto:zoed@mit.edu">zoed@mit.edu</a></p>
+      <p class="contact-note">If you're reaching out about industry roles, please include timeline + location.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Zoe De Simone · <a href="mailto:zoed@mit.edu">zoed@mit.edu</a></p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
