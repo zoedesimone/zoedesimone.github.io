@@ -217,6 +217,54 @@ body {
 .theme-links a { color: var(--accent); text-decoration: none; }
 .theme-links a:hover { text-decoration: underline; }
 
+/* --- Selected Work: heading + filters on one line --- */
+.work-head-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.work-head-row .section-head { margin-bottom: 0; }
+.work-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1.25rem;
+  margin-left: auto;
+}
+.work-filter {
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+.work-filter:hover {
+  color: var(--text);
+}
+.work-filter.is-active {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.work-filter-count {
+  font-size: 0.75em;
+  vertical-align: super;
+  margin-left: 0.05em;
+  font-weight: 500;
+}
+.work-filter[data-work-filter="all"] .work-filter-count { display: none; }
+
+/* Cards hidden by filter (JS toggles this) */
+.work-card[data-work-category].is-hidden-by-filter {
+  display: none !important;
+}
+
 /* --- Selected Work (horizontal cards) --- */
 .work-grid {
   display: flex;

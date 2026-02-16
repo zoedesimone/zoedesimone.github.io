@@ -91,7 +91,8 @@
           <p>Building physics-informed and stochastic modeling frameworks for complex planning under uncertainty.</p>
           <ul class="theme-links">
             <li><a href="https://www.sciencedirect.com/science/article/pii/S0301421525003052" target="_blank" rel="noopener">City-Scale Decarbonization</a></li>
-            <li><a href="https://www.eddy3d.com/" target="_blank" rel="noopener">Eddy3D & CFD Surrogate</a></li>
+            <li><a href="https://www.eddy3d.com/" target="_blank" rel="noopener">Eddy3D</a></li>
+            <li><a href="#work" rel="noopener">CFD Surrogate</a></li>
           </ul>
         </article>
         <article class="theme-card">
@@ -107,9 +108,19 @@
 
     <!-- 4. Selected Work -->
     <section id="work" class="section work">
-      <h2 class="section-head">Selected Work</h2>
+      <div class="work-head-row">
+        <h2 class="section-head">Selected Work</h2>
+        <nav class="work-filters" aria-label="Filter work by category">
+        <button type="button" class="work-filter is-active" data-work-filter="all">Show All</button>
+        <button type="button" class="work-filter" data-work-filter="human-ai">Human–AI<span class="work-filter-count">2</span></button>
+        <button type="button" class="work-filter" data-work-filter="built-environment">Built environment<span class="work-filter-count">5</span></button>
+        <button type="button" class="work-filter" data-work-filter="ml-surrogates">ML & surrogates<span class="work-filter-count">4</span></button>
+        <button type="button" class="work-filter" data-work-filter="simulation">Simulation<span class="work-filter-count">3</span></button>
+        <button type="button" class="work-filter" data-work-filter="computer-vision">Computer vision<span class="work-filter-count">3</span></button>
+        </nav>
+      </div>
       <div class="work-grid">
-        <article class="work-card">
+        <article class="work-card" data-work-category="human-ai ml-surrogates computer-vision">
           <div class="work-card-image">
               <img src="img/Worldviewer/Dashboard_UI.jpg" alt="DiffusionWorldViewer" loading="lazy" />
             </div>
@@ -125,7 +136,7 @@
             </div>
           </div>
         </article>
-        <article class="work-card">
+        <article class="work-card" data-work-category="built-environment simulation">
           <div class="work-card-image">
             <img src="img/city-scale-decarbonazation/Picture3.jpg" alt="City-Scale Decarbonization Toolkit" loading="lazy" />
           </div>
@@ -140,22 +151,37 @@
             </div>
           </div>
         </article>
-        <article class="work-card">
+        <article class="work-card" data-work-category="built-environment simulation">
           <div class="work-card-image">
-              <img src="img/Eddy/flow_square-01.jpg" alt="Eddy3D" loading="lazy" />
+              <img src="img/Eddy/flow_square-01.jpg" alt="Eddy3D Indoor Airflow Simulation" loading="lazy" />
             </div>
           <div class="work-card-body">
-            <h3 class="work-card-title">Eddy3D & CFD Surrogate Model</h3>
+            <h3 class="work-card-title">Eddy3D — Indoor Airflow Simulation</h3>
             <p class="work-card-authors">Zoe De Simone, Patrick Kastner, Timur Dogan</p>
             <p class="work-card-venue">Building Simulation Conference (2021)</p>
-            <p class="work-card-desc">Physics-informed ML system reducing simulation time from 3+ hours to ~1 second. 20k+ downloads.</p>
+            <p class="work-card-desc">Development of the Indoor Eddy3D simulation tool for floor plan layouts and ventilation impact on indoor air quality and pathogen spread. 20k+ downloads.</p>
             <div class="work-card-tags">
               <a href="https://publications.ibpsa.org/conference/paper/?id=bs2021_30632" target="_blank" rel="noopener" class="work-tag">Paper</a>
               <a href="https://www.eddy3d.com/" target="_blank" rel="noopener" class="work-tag">Software</a>
             </div>
           </div>
         </article>
-        <article class="work-card work-card-hidden">
+        <article class="work-card" data-work-category="built-environment ml-surrogates simulation">
+          <div class="work-card-image">
+            <img src="img/ML-surrogate/GAN_Results_Best_Worst-01.png" alt="CFD Surrogate: Surrogate vs baseline CFD" loading="lazy" />
+          </div>
+          <div class="work-card-body">
+            <h3 class="work-card-title">Real-Time Interactive Airflow Feedback Using CFD Surrogates</h3>
+            <p class="work-card-authors">Zoe De Simone, Patrick Kastner, Timur Dogan</p>
+            <p class="work-card-venue">Forthcoming · Cornell Environmental Systems Lab</p>
+            <p class="work-card-desc">Physics-informed ML surrogate model reducing CFD simulation time from 3+ hours to ~1 second. Enables real-time, interactive airflow feedback from input encodings for early-stage design exploration.</p>
+            <div class="work-card-tags">
+              <span class="work-tag">Paper forthcoming</span>
+              <a href="https://www.eddy3d.com/" target="_blank" rel="noopener" class="work-tag">Context</a>
+            </div>
+          </div>
+        </article>
+        <article class="work-card work-card-hidden" data-work-category="human-ai ml-surrogates computer-vision">
           <div class="work-card-image work-card-image-placeholder">
             <span>In progress</span>
           </div>
@@ -167,7 +193,7 @@
             <div class="work-card-tags"></div>
           </div>
         </article>
-        <article class="work-card">
+        <article class="work-card" data-work-category="built-environment ml-surrogates computer-vision">
           <div class="work-card-image">
             <img src="img/window-to-wall-ratios/WWR.png" alt="Window-to-Wall Ratio Detection using SegFormer" loading="lazy" />
           </div>
@@ -182,7 +208,7 @@
             </div>
           </div>
         </article>
-        <article class="work-card">
+        <article class="work-card" data-work-category="built-environment">
           <div class="work-card-image">
             <img src="img/Flexiarch/tool.jpg" alt="FlexiArch" loading="lazy" />
           </div>
