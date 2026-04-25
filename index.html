@@ -8,122 +8,57 @@
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
 </head>
 <body>
-  <nav class="nav" aria-label="Main">
-    <a href="#hero" class="nav-logo">Zoe De Simone</a>
-    <div class="nav-links">
-      <a href="#about">About</a>
-      <a href="#news">News</a>
-      <a href="#work">Work</a>
-      <a href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </nav>
-
   <main>
-    <!-- 1. Hero -->
-    <section id="hero" class="section hero">
-      <div class="hero-photo">
-        <img src="img/headshot/Zoe.jpg" alt="Zoe De Simone" />
-      </div>
-      <div class="hero-content">
-        <h1 class="hero-name">Zoe De Simone</h1>
-        <p class="hero-title">PhD Student, MIT CSAIL · NSF Graduate Fellow</p>
-        <p class="hero-tagline">I build applied machine learning systems that support human decision-making and creative collaboration.</p>
-        <p class="hero-links">
-          <a href="mailto:zoed@mit.edu">Email</a>
-          <span class="sep">·</span>
-          <a href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-          <span class="sep">·</span>
-          <a href="https://scholar.google.com/citations?user=YOUR_SCHOLAR_ID" target="_blank" rel="noopener">Google Scholar</a>
-          <span class="sep">·</span>
-          <a href="https://github.com/zoedesimone" target="_blank" rel="noopener">GitHub</a>
-          <span class="sep">·</span>
-          <a href="https://www.linkedin.com/in/zoedesimone" target="_blank" rel="noopener">LinkedIn</a>
-        </p>
-        <p class="hero-previously">Previously: Sustainable Design Lab (MIT), Cornell Environmental Systems Lab, SmartFAB, Point72.</p>
-      </div>
-    </section>
-
-    <!-- 2. About -->
-    <section id="about" class="section about">
-      <h2 class="section-head">About</h2>
-      <div class="about-text">
-        <p>I started in architecture, designing physical systems shaped by airflow, light, and constraint. That experience led me to machine learning — first through physics-informed simulation tools, and later through multimodal generative systems.</p>
-        <p>Today, I build applied ML systems that integrate into real decision workflows — from city-scale decarbonization planning to human–AI co-creation tools. I care about building intelligent systems that are not only powerful, but legible, steerable, and useful in practice.</p>
+    <!-- 1. Introduction -->
+    <section id="intro" class="section intro">
+      <div class="intro-layout">
+        <div class="intro-photo">
+          <img src="img/headshot/Zoe.jpg" alt="Zoe De Simone" />
+        </div>
+        <div class="intro-body">
+          <h1 class="intro-name">Zoe De Simone</h1>
+          <p class="intro-role">PhD in Computer Science at CSAIL · NSF Graduate Fellow</p>
+          <div class="intro-bio">
+            <p>Zoe De Simone is a PhD student in Computer Science at MIT and an NSF Graduate Research Fellow. Her research focuses on human-AI collaboration and alignment in generative AI systems.</p>
+            <p>She previously completed dual master's degrees in Building Technology and EECS at MIT, where she built decision-support tools for equitable city-scale building decarbonization, and earned her B.Arch from Cornell, where she co-developed Eddy3D and worked on surrogate ML models for airflow simulation.</p>
+            <p>She has collaborated with <a href="https://www.ashiawilson.com/" target="_blank" rel="noopener">Ashia Wilson</a>, <a href="https://mgordon.me/" target="_blank" rel="noopener">Mitchell Gordon</a>, <a href="https://people.csail.mit.edu/fredo/" target="_blank" rel="noopener">Fredo Durand</a>, <a href="https://www.csail.mit.edu/person/arvind-satyanarayan" target="_blank" rel="noopener">Arvind Satyanarayan</a>, <a href="https://architecture.mit.edu/people/christoph-reinhart" target="_blank" rel="noopener">Christoph Reinhart</a>, <a href="https://www.cee.cornell.edu/faculty-directory/timur-kamil-dogan" target="_blank" rel="noopener">Timur Dogan</a>, and <a href="https://infosci.cornell.edu/content/kalantari" target="_blank" rel="noopener">Saleh Kalantari</a>, and worked in industry at <a href="https://www.point72.com/" target="_blank" rel="noopener">Point72</a> and <a href="https://www.smartfab.ai/" target="_blank" rel="noopener">SmartFab</a> on applied AI systems in finance and manufacturing.</p>
+          </div>
+          <p class="intro-links">
+            <a href="mailto:zoed@mit.edu">Email</a>
+            <span class="sep">·</span>
+            <a href="https://scholar.google.com/citations?user=YOUR_SCHOLAR_ID" target="_blank" rel="noopener">Google Scholar</a>
+            <span class="sep">·</span>
+            <a href="https://github.com/zoedesimone" target="_blank" rel="noopener">GitHub</a>
+            <span class="sep">·</span>
+            <a href="https://www.linkedin.com/in/zoedesimone" target="_blank" rel="noopener">LinkedIn</a>
+          </p>
+          <p class="intro-previously">Previously: <a href="https://architecture.mit.edu/group/sustainable-design-lab" target="_blank" rel="noopener">Sustainable Design Lab (MIT)</a>, <a href="https://esl.cornell.edu/" target="_blank" rel="noopener">Cornell Environmental Systems Lab</a>, <a href="https://www.fosterandpartners.com/" target="_blank" rel="noopener">Foster + Partners R&amp;D</a>, <a href="https://www.smartfab.ai/" target="_blank" rel="noopener">SmartFab</a>, <a href="https://www.point72.com/" target="_blank" rel="noopener">Point72</a>.</p>
+          <p class="intro-email-line"><a href="mailto:zoed@mit.edu">zoed@mit.edu</a></p>
+        </div>
       </div>
     </section>
 
-    <!-- Recent News -->
-    <section id="news" class="section news">
-      <h2 class="section-head">Recent News</h2>
-      <ul class="news-list">
-        <li class="news-item">
-          <span class="news-date">2025</span>
-          <span class="news-text">Energy Policy paper on equity and building decarbonization published.</span>
-        </li>
-        <li class="news-item">
-          <span class="news-date">2024</span>
-          <span class="news-text">Presented Window-to-Wall Ratio Detection using SegFormer at CVPR Workshop on Computer Vision in the Built Environment.</span>
-        </li>
-        <li class="news-item">
-          <span class="news-date">2024</span>
-          <span class="news-text">Joined MIT CSAIL as a PhD student; NSF Graduate Research Fellow.</span>
-        </li>
-      </ul>
-    </section>
-
-    <!-- 3. Research & Systems Themes -->
-    <section id="themes" class="section themes">
-      <h2 class="section-head">Research & Systems Themes</h2>
-      <div class="theme-grid">
-        <article class="theme-card">
-          <h3>Multimodal & Generative AI Systems</h3>
-          <p>Designing and implementing interactive systems that operationalize generative models in real workflows.</p>
-          <ul class="theme-links">
-            <li><a href="https://arxiv.org/abs/2309.09944" target="_blank" rel="noopener">DiffusionWorldViewer</a></li>
-          </ul>
-        </article>
-        <article class="theme-card">
-          <h3>Simulation-Driven Decision Systems</h3>
-          <p>Building physics-informed and stochastic modeling frameworks for complex planning under uncertainty.</p>
-          <ul class="theme-links">
-            <li><a href="https://www.sciencedirect.com/science/article/pii/S0301421525003052" target="_blank" rel="noopener">City-Scale Decarbonization</a></li>
-            <li><a href="https://www.eddy3d.com/" target="_blank" rel="noopener">Eddy3D</a></li>
-            <li><a href="#work" rel="noopener">CFD Surrogate</a></li>
-          </ul>
-        </article>
-        <article class="theme-card">
-          <h3>Human–AI Workflow Design</h3>
-          <p>Integrating ML systems into expert environments and decision processes.</p>
-          <ul class="theme-links">
-            <li><a href="https://arxiv.org/abs/2309.09944" target="_blank" rel="noopener">DiffusionWorldViewer</a></li>
-            <li><a href="https://www.sciencedirect.com/science/article/pii/S0301421525003052" target="_blank" rel="noopener">Decarbonization Toolkit</a></li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <!-- 4. Selected Work -->
-    <section id="work" class="section work">
+    <!-- 2. Publications (project cards) -->
+    <section id="publications" class="section work">
       <div class="work-head-row">
-        <h2 class="section-head">Selected Work</h2>
+        <h2 class="section-head">Publications &amp; Projects</h2>
         <nav class="work-filters" aria-label="Filter work by category">
-        <button type="button" class="work-filter is-active" data-work-filter="all">Show All</button>
-        <button type="button" class="work-filter" data-work-filter="human-ai">Human–AI<span class="work-filter-count">2</span></button>
-        <button type="button" class="work-filter" data-work-filter="built-environment">Built environment<span class="work-filter-count">5</span></button>
-        <button type="button" class="work-filter" data-work-filter="ml-surrogates">ML & surrogates<span class="work-filter-count">4</span></button>
-        <button type="button" class="work-filter" data-work-filter="simulation">Simulation<span class="work-filter-count">3</span></button>
-        <button type="button" class="work-filter" data-work-filter="computer-vision">Computer vision<span class="work-filter-count">3</span></button>
+          <button type="button" class="work-filter is-active" data-work-filter="all">Show All</button>
+          <button type="button" class="work-filter" data-work-filter="human-ai">Human–AI<span class="work-filter-count">3</span></button>
+          <button type="button" class="work-filter" data-work-filter="built-environment">Built environment<span class="work-filter-count">5</span></button>
+          <button type="button" class="work-filter" data-work-filter="ml-surrogates">ML & surrogates<span class="work-filter-count">4</span></button>
+          <button type="button" class="work-filter" data-work-filter="simulation">Simulation<span class="work-filter-count">3</span></button>
+          <button type="button" class="work-filter" data-work-filter="computer-vision">Computer vision<span class="work-filter-count">3</span></button>
         </nav>
       </div>
       <div class="work-grid">
-        <article class="work-card" data-work-category="human-ai ml-surrogates computer-vision">
+        <article class="work-card" data-work-category="human-ai ml-surrogates computer-vision" data-work-year="2023">
           <div class="work-card-image">
-              <img src="img/Worldviewer/Dashboard_UI.jpg" alt="DiffusionWorldViewer" loading="lazy" />
-            </div>
+            <img src="img/Worldviewer/Dashboard_UI.jpg" alt="DiffusionWorldViewer" loading="lazy" />
+          </div>
           <div class="work-card-body">
             <h3 class="work-card-title">DiffusionWorldViewer</h3>
             <p class="work-card-authors">Zoe De Simone, Angie Boggust, Arvind Satyanarayan, Ashia Wilson</p>
@@ -136,7 +71,7 @@
             </div>
           </div>
         </article>
-        <article class="work-card" data-work-category="built-environment simulation">
+        <article class="work-card" data-work-category="built-environment simulation" data-work-year="2025">
           <div class="work-card-image">
             <img src="img/city-scale-decarbonazation/Picture3.jpg" alt="City-Scale Decarbonization Toolkit" loading="lazy" />
           </div>
@@ -147,16 +82,16 @@
             <p class="work-card-desc">Human-in-the-loop stochastic optimization framework for equitable retrofit planning.</p>
             <div class="work-card-tags">
               <a href="https://www.sciencedirect.com/science/article/pii/S0301421525003052" target="_blank" rel="noopener" class="work-tag">Paper</a>
-              <a href="https://dspace.mit.edu/handle/1721.1/157353" target="_blank" rel="noopener" class="work-tag">Paper</a>
+              <a href="https://dspace.mit.edu/handle/1721.1/157353" target="_blank" rel="noopener" class="work-tag">Thesis</a>
             </div>
           </div>
         </article>
-        <article class="work-card" data-work-category="built-environment simulation">
+        <article class="work-card" data-work-category="built-environment simulation" data-work-year="2021">
           <div class="work-card-image">
-              <img src="img/Eddy/flow_square-01.jpg" alt="Eddy3D Indoor Airflow Simulation" loading="lazy" />
-            </div>
+            <img src="img/Eddy/flow_square-01.jpg" alt="Eddy3D Indoor Airflow Simulation" loading="lazy" />
+          </div>
           <div class="work-card-body">
-            <h3 class="work-card-title">Eddy3D — Indoor Airflow Simulation</h3>
+            <h3 class="work-card-title">Eddy3D — Indoor Airflow Simulation Tool for CAD</h3>
             <p class="work-card-authors">Zoe De Simone, Patrick Kastner, Timur Dogan</p>
             <p class="work-card-venue">Building Simulation Conference (2021)</p>
             <p class="work-card-desc">Development of the Indoor Eddy3D simulation tool for floor plan layouts and ventilation impact on indoor air quality and pathogen spread. 20k+ downloads.</p>
@@ -166,7 +101,7 @@
             </div>
           </div>
         </article>
-        <article class="work-card" data-work-category="built-environment ml-surrogates simulation">
+        <article class="work-card" data-work-category="built-environment ml-surrogates simulation" data-work-year="0">
           <div class="work-card-image">
             <img src="img/ML-surrogate/GAN_Results_Best_Worst-01.png" alt="CFD Surrogate: Surrogate vs baseline CFD" loading="lazy" />
           </div>
@@ -181,19 +116,36 @@
             </div>
           </div>
         </article>
-        <article class="work-card work-card-hidden" data-work-category="human-ai ml-surrogates computer-vision">
-          <div class="work-card-image work-card-image-placeholder">
-            <span>In progress</span>
+        <article class="work-card" data-work-category="human-ai" data-work-year="2026">
+          <div class="work-card-image">
+            <img src="img/work/creo-overview.png" alt="Creo progressive co-creative ideation pipeline" loading="lazy" />
           </div>
           <div class="work-card-body">
-            <h3 class="work-card-title">From One-Shot Generation to Co-Creation Partners</h3>
-            <p class="work-card-authors">Zoe De Simone (with Arvind Satyanarayan, Fredo Durand)</p>
-            <p class="work-card-venue">In progress</p>
-            <p class="work-card-desc">Designing a multimodal AI system for iterative, user-steered image generation.</p>
-            <div class="work-card-tags"></div>
+            <h3 class="work-card-title">Creo: From One-Shot Image Generation to Progressive, Co-Creative Ideation</h3>
+            <p class="work-card-authors">Zoe De Simone, Angie Boggust, Fredo Durand, Ashia Wilson, Arvind Satyanarayan</p>
+            <p class="work-card-venue">arXiv (2026)</p>
+            <p class="work-card-desc">Creo is a multi-stage text-to-image system that supports ideation from sketch-like abstractions to high-fidelity outputs with stage-level edits and locking. In comparative studies, people reported stronger ownership and produced more diverse results than with one-shot generation.</p>
+            <div class="work-card-tags">
+              <a href="https://arxiv.org/abs/2604.13956" target="_blank" rel="noopener" class="work-tag">Paper</a>
+            </div>
           </div>
         </article>
-        <article class="work-card" data-work-category="built-environment ml-surrogates computer-vision">
+        <article class="work-card" data-work-category="human-ai" data-work-year="2026">
+          <div class="work-card-image">
+            <img src="img/work/fantasia-diagram.png" alt="Alignment has a Fantasia Problem interaction diagram" loading="lazy" />
+          </div>
+          <div class="work-card-body">
+            <h3 class="work-card-title">Alignment has a Fantasia Problem</h3>
+            <p class="work-card-authors">Nathanael Jo, Zoe De Simone, Mitchell Gordon, Ashia Wilson</p>
+            <p class="work-card-venue">arXiv (2026) · ICLR HCAIR Workshop</p>
+            <p class="work-card-desc">This work argues that instruction-tuned systems often assume prompts are complete expressions of intent even when users are still forming goals. It characterizes these breakdowns as Fantasia interactions and proposes alignment approaches that support intent formation over time through cognitively informed interaction design.</p>
+            <div class="work-card-tags">
+              <a href="https://arxiv.org/abs/2604.21827" target="_blank" rel="noopener" class="work-tag">Paper</a>
+              <a href="https://hc-air.github.io/hcair26/" target="_blank" rel="noopener" class="work-tag">ICLR HCAIR Workshop</a>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-work-category="built-environment ml-surrogates computer-vision" data-work-year="2024">
           <div class="work-card-image">
             <img src="img/window-to-wall-ratios/WWR.png" alt="Window-to-Wall Ratio Detection using SegFormer" loading="lazy" />
           </div>
@@ -208,7 +160,7 @@
             </div>
           </div>
         </article>
-        <article class="work-card" data-work-category="built-environment">
+        <article class="work-card" data-work-category="built-environment" data-work-year="2023">
           <div class="work-card-image">
             <img src="img/Flexiarch/tool.jpg" alt="FlexiArch" loading="lazy" />
           </div>
@@ -226,30 +178,103 @@
       <p class="work-scholar"><a href="https://scholar.google.com/citations?user=YOUR_SCHOLAR_ID" target="_blank" rel="noopener">Full publication list on Google Scholar →</a></p>
     </section>
 
-    <!-- 6. Industry & Experience -->
-    <section id="industry" class="section industry">
-      <h2 class="section-head">Industry & Experience</h2>
-      <p class="industry-text">I have worked in AI-driven manufacturing and systematic macro investing, where I built and integrated ML systems into production workflows. My work focused on multimodal pipelines, dashboard redesign, model integration, and human–AI decision support. Selected details available upon request.</p>
+    <!-- 3. Awards and Honors -->
+    <section id="awards" class="section awards">
+      <h2 class="section-head">Awards and Honors</h2>
+      <ul class="awards-list">
+        <li class="awards-item">
+          <span class="awards-title">NSF Graduate Research Fellowship</span>
+          <span class="awards-meta">2022–2027</span>
+          <span class="awards-desc">National Science Foundation graduate support.</span>
+        </li>
+        <li class="awards-item">
+          <span class="awards-title">Cornell Best Thesis Award</span>
+          <span class="awards-meta">2022</span>
+          <span class="awards-desc">Recognized for outstanding bachelor's thesis work.</span>
+        </li>
+        <li class="awards-item">
+          <span class="awards-title">Hunter Rawlings Presidential Scholar</span>
+          <span class="awards-meta">2020–2022</span>
+          <span class="awards-desc">Cornell University undergraduate research honor.</span>
+        </li>
+        <li class="awards-item">
+          <span class="awards-title">Design Awards (×3)</span>
+          <span class="awards-meta">Cornell Studio</span>
+          <span class="awards-desc">3x winner of design competitions at Cornell.</span>
+        </li>
+      </ul>
+      <h3 class="subsection-head">Selected talks</h3>
+      <ul class="talks-list">
+        <li>MIT Graphics Lab · 2025</li>
+        <li>Apple · 2025</li>
+        <li><a href="https://cvpr.thecvf.com/" target="_blank" rel="noopener">CVPR Workshop on Computer Vision in the Built Environment</a> · 2024</li>
+        <li>Northeast HCI · 2024</li>
+        <li>Cornell Generative Design · 2023</li>
+        <li>Building Simulation · 2021</li>
+        <li>Cornell Robotics · 2021</li>
+      </ul>
     </section>
 
-    <!-- 7. Honors & Talks -->
-    <section id="honors" class="section honors">
-      <h2 class="section-head">Honors & Talks</h2>
-      <p class="honors-block">
-        <span class="honors-label">Honors:</span> NSF Graduate Research Fellow (2022–2027) · Cornell Best Thesis Award (2022) · Hunter Rawlings Presidential Scholar (2020–2022) · 3× Design Awards (Cornell Studio)
-      </p>
-      <p class="honors-block">
-        <span class="honors-label">Talks:</span> MIT Graphics Lab 2025 · Apple 2025 · <a href="https://cvpr.thecvf.com/" target="_blank" rel="noopener">CVPR Workshop 2024</a> · Northeast HCI 2024 · Cornell Generative Design 2023 · Building Simulation 2021 · Cornell Robotics 2021
-      </p>
+    <!-- 4. News and Features -->
+    <section id="news" class="section news-features">
+      <h2 class="section-head">News and Features</h2>
+      <ul class="features-list">
+        <li class="feature-item">
+          <span class="feature-date">2026</span>
+          <div class="feature-body">
+            <p class="feature-title">Presented our paper, "Alignment has a Fantasia Problem," at the ICLR 2026 Workshop</p>
+            <p class="feature-detail">From Human Cognition to AI Reasoning: Models, Methods, and Applications in Rio.</p>
+            <a href="https://hc-air.github.io/hcair26/" target="_blank" rel="noopener" class="feature-link">Workshop site →</a>
+          </div>
+        </li>
+        <li class="feature-item">
+          <span class="feature-date">2026</span>
+          <div class="feature-body">
+            <p class="feature-title">Presented a poster on Creo at the New England Symposium of Computer Graphics</p>
+          </div>
+        </li>
+        <li class="feature-item">
+          <span class="feature-date">2025</span>
+          <div class="feature-body">
+            <p class="feature-title">Interned at Point72 as a quant in a macro pod for 6 months</p>
+            <p class="feature-detail">Worked on generating trading dashboards and signals.</p>
+          </div>
+        </li>
+        <li class="feature-item">
+          <span class="feature-date">2024</span>
+          <div class="feature-body">
+            <p class="feature-title">Started my PhD in Computer Science at MIT</p>
+          </div>
+        </li>
+        <li class="feature-item">
+          <span class="feature-date">2024</span>
+          <div class="feature-body">
+            <p class="feature-title">Window-to-Wall Ratio Detection using SegFormer</p>
+            <p class="feature-detail">Presented at the CVPR Workshop on Computer Vision in the Built Environment.</p>
+            <a href="https://arxiv.org/abs/2406.02706" target="_blank" rel="noopener" class="feature-link">Paper →</a>
+          </div>
+        </li>
+        <li class="feature-item">
+          <span class="feature-date">2024</span>
+          <div class="feature-body">
+            <p class="feature-title">Graduated from MIT with a dual MS in EECS and Building Technology</p>
+          </div>
+        </li>
+        <li class="feature-item">
+          <span class="feature-date">2022</span>
+          <div class="feature-body">
+            <p class="feature-title">Received the NSF GRFP for my work in CFD surrogate modeling for indoor spaces</p>
+          </div>
+        </li>
+        <li class="feature-item">
+          <span class="feature-date">2022</span>
+          <div class="feature-body">
+            <p class="feature-title">Graduated with a BArch from Cornell with awards for best thesis</p>
+          </div>
+        </li>
+      </ul>
     </section>
 
-    <!-- 8. Contact -->
-    <section id="contact" class="section contact">
-      <h2 class="section-head">Contact</h2>
-      <p class="contact-intro">I'm open to collaborations and conversations about applied ML systems, human–AI interaction, and decision-support tools.</p>
-      <p class="contact-email"><a href="mailto:zoed@mit.edu">zoed@mit.edu</a></p>
-      <p class="contact-note">If you're reaching out about industry roles, please include timeline + location.</p>
-    </section>
   </main>
 
   <footer class="footer">
