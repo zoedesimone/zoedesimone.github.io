@@ -1,58 +1,37 @@
 (function () {
   'use strict';
 
-  var nav = document.querySelector('.nav');
-  var navLinks = document.querySelectorAll('.nav-links a');
-
-  // Smooth scroll for anchor links (nav and in-page)
-  document.querySelectorAll('a[href^="#"]').forEach(function (link) {
-    link.addEventListener('click', function (e) {
-      var id = this.getAttribute('href');
-      if (id === '#') return;
-      var target = document.querySelector(id);
-      if (target) {
-        e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    });
-  });
-
-  // Optional: set active nav link based on scroll position
-  function setActiveSection() {
-    var sections = document.querySelectorAll('.section[id]');
-    var scrollY = window.scrollY;
-    var navHeight = nav ? nav.offsetHeight : 56;
-
-    var current = '';
-    sections.forEach(function (section) {
-      var top = section.offsetTop - navHeight - 20;
-      var height = section.offsetHeight;
-      if (scrollY >= top && scrollY < top + height) {
-        current = section.getAttribute('id');
-      }
-    });
-
-    navLinks.forEach(function (a) {
-      var href = a.getAttribute('href');
-      if (href === '#' + current) {
-        a.classList.add('active');
-      } else {
-        a.classList.remove('active');
-      }
-    });
-  }
-
-  window.addEventListener('scroll', setActiveSection);
-  setActiveSection();
-
   // Selected work filters
   var filterBar = document.querySelector('.work-filters');
   if (filterBar) {
+    var workGrid = document.querySelector('.work-grid');
     var filterBtns = filterBar.querySelectorAll('.work-filter');
     var workCards = document.querySelectorAll('.work-grid .work-card[data-work-category]');
     var activeFilter = 'all';
 
+    function getCardYear(card) {
+      var explicitYear = parseInt(card.getAttribute('data-work-year') || '0', 10);
+      if (!isNaN(explicitYear) && explicitYear > 0) return explicitYear;
+      var venue = card.querySelector('.work-card-venue');
+      if (!venue) return 0;
+      var match = venue.textContent.match(/\b(19|20)\d{2}\b/);
+      return match ? parseInt(match[0], 10) : 0;
+    }
+
+    function sortWorkCardsByYearDesc() {
+      if (!workGrid) return;
+      var cards = Array.prototype.slice.call(workCards);
+      cards.sort(function (a, b) {
+        return getCardYear(b) - getCardYear(a);
+      });
+      cards.forEach(function (card) {
+        workGrid.appendChild(card);
+      });
+    }
+
     function applyWorkFilter(filter) {
+      // Always keep cards ordered newest-to-oldest before filtering.
+      sortWorkCardsByYearDesc();
       activeFilter = filter;
       filterBtns.forEach(function (btn) {
         btn.classList.toggle('is-active', btn.getAttribute('data-work-filter') === filter);
@@ -73,5 +52,11 @@
         applyWorkFilter(this.getAttribute('data-work-filter'));
       });
     });
+
+    // Keep all cards ordered newest-to-oldest by project year.
+    sortWorkCardsByYearDesc();
+
+    // Ensure newly added cards are visible on first load.
+    applyWorkFilter(activeFilter);
   }
 })();
