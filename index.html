@@ -45,7 +45,8 @@
         <h2 class="section-head">Publications &amp; Projects</h2>
         <nav class="work-filters" aria-label="Filter work by category">
           <button type="button" class="work-filter is-active" data-work-filter="all">Show All</button>
-          <button type="button" class="work-filter" data-work-filter="human-ai">Human–AI<span class="work-filter-count">3</span></button>
+          <button type="button" class="work-filter" data-work-filter="human-ai">Human–AI<span class="work-filter-count">4</span></button>
+          <button type="button" class="work-filter" data-work-filter="finance">Finance<span class="work-filter-count">1</span></button>
           <button type="button" class="work-filter" data-work-filter="built-environment">Built environment<span class="work-filter-count">5</span></button>
           <button type="button" class="work-filter" data-work-filter="ml-surrogates">ML & surrogates<span class="work-filter-count">4</span></button>
           <button type="button" class="work-filter" data-work-filter="simulation">Simulation<span class="work-filter-count">3</span></button>
@@ -53,6 +54,20 @@
         </nav>
       </div>
       <div class="work-grid">
+        <article class="work-card" data-work-category="human-ai finance" data-work-year="2026">
+          <div class="work-card-image">
+            <img src="img/systemic_risk/img.png" alt="Why Better Models Can Create Riskier Systems" loading="lazy" />
+          </div>
+          <div class="work-card-body">
+            <h3 class="work-card-title">Why Better Models Can Create Riskier Systems: Evidence from LLM Agents in Financial Markets</h3>
+            <p class="work-card-authors">Jillian Ross, Eric So, Zoe De Simone, Charles Pozniak, Andrew W. Lo</p>
+            <p class="work-card-venue">arXiv (2026)</p>
+            <p class="work-card-desc">Agent-based market simulations show that as LLM traders become more capable, their behavior grows more correlated. Shared reasoning lowers market risk when the agents are right, but amplifies it under common misinformation — a "capability paradox" where stronger components can weaken the overall system.</p>
+            <div class="work-card-tags">
+              <a href="https://arxiv.org/abs/2609.04373" target="_blank" rel="noopener" class="work-tag">Paper</a>
+            </div>
+          </div>
+        </article>
         <article class="work-card" data-work-category="human-ai ml-surrogates computer-vision" data-work-year="2023">
           <div class="work-card-image">
             <img src="img/Worldviewer/Dashboard_UI.jpg" alt="DiffusionWorldViewer" loading="lazy" />
@@ -136,7 +151,7 @@
             <h3 class="work-card-title">Alignment has a Fantasia Problem</h3>
             <p class="work-card-authors">Nathanael Jo, Zoe De Simone, Mitchell Gordon, Ashia Wilson</p>
             <p class="work-card-venue">arXiv (2026) · ICLR HCAIR Workshop</p>
-            <p class="work-card-desc">This work argues that instruction-tuned systems often assume prompts are complete expressions of intent even when users are still forming goals. It characterizes these breakdowns as Fantasia interactions and proposes alignment approaches that support intent formation over time through cognitively informed interaction design.</p>
+            <p class="work-card-desc">Human cognition moves from abstract to concrete, but instruction-tuned AI often short-circuits that process by jumping straight to a finished output, taking away user agency when goals are still forming. The paper names these failures "Fantasia interactions" and argues alignment research should train and evaluate models to allocate cognitive responsibility well within an interaction.</p>
             <div class="work-card-tags">
               <a href="https://arxiv.org/abs/2604.21827" target="_blank" rel="noopener" class="work-tag">Paper</a>
               <a href="https://hc-air.github.io/hcair26/" target="_blank" rel="noopener" class="work-tag">ICLR HCAIR Workshop</a>
